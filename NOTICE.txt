@@ -1,0 +1,6 @@
+This template includes DX Library 3.25a files.
+
+DX Library Copyright (C) 2001-2025 Takumi Yamada.
+
+For DX Library and third-party library notices, see:
+third_party/DxLib/DxLib.txt
